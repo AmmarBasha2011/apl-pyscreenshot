@@ -1,20 +1,20 @@
 {
-  "name": "pyscreenshot",
-  "package": "pyscreenshot",
-  "version": "1.0.0",
-  "title": "مكتبة pyscreenshot — مكتبة pyscreenshot للغة APL للغة APL",
-  "description": "مكتبة pyscreenshot للغة APL. كلمات عربية للغة APL تلف حزمة pyscreenshot.",
-  "entry": "pyscreenshot_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyscreenshot"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyscreenshot"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyscreenshot"
+ "name": "pyscreenshot",
+ "package": "pyscreenshot",
+ "version": "1.0.0",
+ "title": "مكتبة pyscreenshot للغة APL",
+ "description": "مكتبة pyscreenshot للغة APL. كلمات عربية للغة APL تلف حزمة pyscreenshot.",
+ "entry": "pyscreenshot_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyscreenshot"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyscreenshot"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyscreenshot"
 }
