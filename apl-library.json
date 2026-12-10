@@ -3,7 +3,7 @@
  "package": "pyscreenshot",
  "version": "1.0.0",
  "title": "مكتبة pyscreenshot للغة APL",
- "description": "مكتبة pyscreenshot للغة APL. كلمات عربية للغة APL تلف حزمة pyscreenshot.",
+ "description": "التقاط الشاشة برمجيًا بأسماء عربية: الخلفيات والنسخ.",
  "entry": "pyscreenshot_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
